@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<layout xmlns="http://reporting.pentaho.org/namespaces/engine/classic/bundle/layout/1.0" xmlns:style="http://reporting.pentaho.org/namespaces/engine/classic/bundle/style/1.0" xmlns:core="http://reporting.pentaho.org/namespaces/engine/attributes/core" xmlns:html="http://reporting.pentaho.org/namespaces/engine/attributes/html" xmlns:swing="http://reporting.pentaho.org/namespaces/engine/attributes/swing" xmlns:pdf="http://reporting.pentaho.org/namespaces/engine/attributes/pdf" xmlns:wizard="http://reporting.pentaho.org/namespaces/engine/attributes/wizard" xmlns:designtime="http://reporting.pentaho.org/namespaces/report-designer/2.0" xmlns:crosstab="http://reporting.pentaho.org/namespaces/engine/attributes/crosstab" xmlns:pentaho="http://reporting.pentaho.org/namespaces/engine/attributes/pentaho" xmlns:table="http://reporting.pentaho.org/namespaces/engine/attributes/table" core:auto-sort="true" xmlns:internal="http://reporting.pentaho.org/namespaces/engine/attributes/internal" internal:compatibility-level="7.0.0" designtime:HorizontalGuideLines="(true,122.0) (true,53.0)" designtime:preview-dialog-bounds="490.0,151.0,700.0,700.0" designtime:zoom="1.5">
+  <style:element-style>
+  </style:element-style>
+  <report-header>
+    <root-level-content designtime:visual-height="38.0">
+      <style:element-style>
+      </style:element-style>
+      <label>
+        <style:element-style>
+          <style:spatial-styles x="13.6" y="6.4" min-width="117" min-height="20"/>
+        </style:element-style>
+        <core:value>NOMBRE DE ARTICULO</core:value>
+      </label>
+      <label>
+        <style:element-style>
+          <style:spatial-styles x="195" y="6.8" min-width="84.6" min-height="20.4"/>
+        </style:element-style>
+        <core:value>$ VENTAS BRUTAS</core:value>
+      </label>
+      <label>
+        <style:element-style>
+          <style:spatial-styles x="410" y="6.4" min-width="100" min-height="20"/>
+        </style:element-style>
+        <core:value>CANTIDAD</core:value>
+      </label>
+      <label>
+        <style:element-style>
+          <style:spatial-styles x="277.6" y="6.8" min-width="59.2" min-height="19.6"/>
+        </style:element-style>
+        <core:value>VENDIDOS </core:value>
+      </label>
+      <label>
+        <style:element-style>
+          <style:spatial-styles x="340.8" y="6.8" min-width="71" min-height="20"/>
+        </style:element-style>
+        <core:value>REEMBOLSOS</core:value>
+      </label>
+    </root-level-content>
+  </report-header>
+  <group core:group-fields="">
+    <style:element-style>
+    </style:element-style>
+    <fields>
+    </fields>
+    <group-header>
+      <root-level-content designtime:hideInLayoutGUI="false" designtime:visual-height="53.99999934434891">
+        <style:element-style>
+        </style:element-style>
+      </root-level-content>
+    </group-header>
+    <data-body>
+      <style:element-style>
+      </style:element-style>
+      <details-header designtime:hideInLayoutGUI="true">
+        <style:element-style>
+          <style:common-styles avoid-page-break="true"/>
+        </style:element-style>
+      </details-header>
+      <details>
+        <root-level-content designtime:visual-height="36.8">
+          <style:element-style>
+            <style:spatial-styles min-height="0"/>
+            <style:text-styles font-size="9"/>
+          </style:element-style>
+          <text-field core:field="Articulos vendidos">
+            <style:element-style>
+              <style:content-styles color="#696868"/>
+              <style:spatial-styles x="276" y="4" min-width="73.6" min-height="20"/>
+            </style:element-style>
+          </text-field>
+          <text-field core:field="ArtÃ­culo">
+            <style:element-style>
+              <style:spatial-styles x="23.2" y="4" min-width="100" min-height="20"/>
+            </style:element-style>
+          </text-field>
+          <text-field core:field="Ventas brutas">
+            <style:element-style>
+              <style:spatial-styles x="195" y="3.4" min-width="52.8" min-height="20"/>
+            </style:element-style>
+          </text-field>
+          <text-field core:field="Articulos reembolsados">
+            <style:element-style>
+              <style:content-styles color="#696868"/>
+              <style:spatial-styles x="349.6" y="4.4" min-width="68.8" min-height="20"/>
+            </style:element-style>
+          </text-field>
+          <text-field core:field="ArticulosVendidosReal">
+            <style:element-style>
+              <style:spatial-styles x="420" y="5.8" min-width="100" min-height="20"/>
+            </style:element-style>
+          </text-field>
+        </root-level-content>
+      </details>
+      <no-data>
+        <root-level-content designtime:hideInLayoutGUI="true" designtime:visual-height="72.0">
+          <style:element-style>
+          </style:element-style>
+        </root-level-content>
+      </no-data>
+      <details-footer designtime:hideInLayoutGUI="true">
+        <style:element-style>
+          <style:common-styles avoid-page-break="true"/>
+        </style:element-style>
+      </details-footer>
+    </data-body>
+    <group-footer>
+      <root-level-content designtime:hideInLayoutGUI="false" designtime:visual-height="72.0">
+        <style:element-style>
+        </style:element-style>
+      </root-level-content>
+    </group-footer>
+  </group>
+  <report-footer>
+    <root-level-content designtime:visual-height="108.0">
+      <style:element-style>
+      </style:element-style>
+    </root-level-content>
+  </report-footer>
+</layout>

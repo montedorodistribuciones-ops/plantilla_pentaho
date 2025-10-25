@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<style xmlns="http://reporting.pentaho.org/namespaces/engine/classic/bundle/style/1.0" xmlns:layout="http://reporting.pentaho.org/namespaces/engine/classic/bundle/layout/1.0" xmlns:core="http://reporting.pentaho.org/namespaces/engine/attributes/core" xmlns:html="http://reporting.pentaho.org/namespaces/engine/attributes/html" xmlns:swing="http://reporting.pentaho.org/namespaces/engine/attributes/swing" xmlns:pdf="http://reporting.pentaho.org/namespaces/engine/attributes/pdf" xmlns:designtime="http://reporting.pentaho.org/namespaces/report-designer/2.0" xmlns:crosstab="http://reporting.pentaho.org/namespaces/engine/attributes/crosstab" xmlns:pentaho="http://reporting.pentaho.org/namespaces/engine/attributes/pentaho" xmlns:table="http://reporting.pentaho.org/namespaces/engine/attributes/table" xmlns:page="http://jfreereport.sourceforge.net/namespaces/reports/legacy/ext">
+  <page-definition horizontal-span="1" vertical-span="1" pageformat="LETTER" orientation="portrait" margin-top="20" margin-left="72" margin-bottom="20" margin-right="72"/>
+  <style-definition>
+  </style-definition>
+  <layout:layout-processors>
+    <layout:expression class="org.pentaho.reporting.engine.classic.core.function.RowBandingFunction">
+      <layout:properties>
+        <layout:property name="ignoreCrosstabMode" class="java.lang.Boolean">false</layout:property>
+        <layout:property name="initialState" class="java.lang.Boolean">false</layout:property>
+        <layout:property name="invisibleBackground">#cccccc</layout:property>
+        <layout:property name="numberOfElements">1</layout:property>
+        <layout:property name="visibleBackground">#e8e8e8</layout:property>
+      </layout:properties>
+    </layout:expression>
+  </layout:layout-processors>
+  <layout:watermark designtime:hideInLayoutGUI="true">
+    <element-style>
+    </element-style>
+  </layout:watermark>
+  <layout:page-header designtime:visual-height="41.6">
+    <element-style>
+      <border-styles background-color="#e6e6e6"/>
+    </element-style>
+    <layout:label>
+      <element-style>
+        <spatial-styles x="133" y="0" min-width="189" min-height="20"/>
+        <text-styles font-face="Aharoni" font-size="16"/>
+      </element-style>
+      <core:value>PLANILLA DE CARGA</core:value>
+    </layout:label>
+    <layout:label>
+      <element-style>
+        <spatial-styles x="133" y="10.6" min-width="100" min-height="20"/>
+        <text-styles font-size="16"/>
+      </element-style>
+      <core:value>FECHA</core:value>
+    </layout:label>
+    <layout:date-field core:format-string="dd-MM-yyyy">
+      <element-style>
+        <spatial-styles x="195" y="10.6" min-width="100" min-height="20"/>
+        <text-styles font-size="20"/>
+      </element-style>
+      <layout:attribute-expression namespace="http://reporting.pentaho.org/namespaces/engine/attributes/core" name="value" formula="=TODAY()"/>
+    </layout:date-field>
+    <layout:date-field core:field="nowfechahora">
+      <element-style>
+        <spatial-styles x="0" y="0" min-width="100" min-height="20"/>
+      </element-style>
+    </layout:date-field>
+  </layout:page-header>
+  <layout:page-footer designtime:visual-height="103.99999684095383">
+    <element-style>
+    </element-style>
+  </layout:page-footer>
+</style>
